@@ -132,7 +132,7 @@ WebVPN 管理器是一款企业级 Web 运维堡垒机平台，通过浏览器�
 - 完整的命令历史记录
 - 安全退出按钮，随时可安全返回控制面板
 
-![image-20260727101253803](/Users/Zhuanz/Desktop/webvpn/README/image-20260727101253803.png)
+![image-20260727101253803](./README/image-20260727101253803.png)
 
 ---
 
@@ -148,7 +148,7 @@ WebVPN 管理器是一款企业级 Web 运维堡垒机平台，通过浏览器�
 - 鼠标和键盘输入完全兼容
 - 通过 Guacamole 协议实现浏览器到 RDP 的桥接
 
-![image-20260727101454562](/Users/Zhuanz/Desktop/webvpn/README/image-20260727101454562.png)
+![image-20260727101454562](./README/image-20260727101454562.png)
 
 ---
 
@@ -166,7 +166,7 @@ WebVPN 管理器是一款企业级 Web 运维堡垒机平台，通过浏览器�
 **使用场景：**
 将内部 OA 系统、监控系统、代码仓库等 Web 应用安全地暴露给远程员工使用。
 
-![image-20260727101549888](/Users/Zhuanz/Desktop/webvpn/README/image-20260727101549888.png)
+![image-20260727101549888](./README/image-20260727101549888.png)
 
 ---
 
@@ -186,7 +186,7 @@ WebVPN 管理器是一款企业级 Web 运维堡垒机平台，通过浏览器�
 **使用场景：**
 运维人员可直接通过浏览器上传配置文件、修改代码、下载日志文件等，无需使用 SCP/SFTP 客户端。
 
-![image-20260727101701226](/Users/Zhuanz/Desktop/webvpn/README/image-20260727101701226.png)
+![image-20260727101701226](./README/image-20260727101701226.png)
 
 ---
 
@@ -207,7 +207,7 @@ WebVPN 管理器是一款企业级 Web 运维堡垒机平台，通过浏览器�
 **使用场景：**
 人事变动时管理员可及时创建或禁用账户；新员工入职时创建账户并分配应用访问权限；员工离职时立即禁用账户。
 
-![image-20260727101723355](/Users/Zhuanz/Desktop/webvpn/README/image-20260727101723355.png)
+![image-20260727101723355](./README/image-20260727101723355.png)
 
 ---
 
@@ -229,7 +229,7 @@ WebVPN 管理器是一款企业级 Web 运维堡垒机平台，通过浏览器�
 **使用场景：**
 管理员将公司所有内部系统在此注册，按需分配给不同岗位的员工访问权限。
 
-![image-20260727101811221](/Users/Zhuanz/Desktop/webvpn/README/image-20260727101811221.png)
+![image-20260727101811221](./README/image-20260727101811221.png)
 
 ---
 
@@ -249,9 +249,9 @@ WebVPN 管理器是一款企业级 Web 运维堡垒机平台，通过浏览器�
 **使用场景：**
 增强账户安全，即使密码泄露，攻击者没有手机上的动态密码也无法登录。
 
-![image-20260727101915454](/Users/Zhuanz/Desktop/webvpn/README/image-20260727101915454.png)
+![image-20260727101915454](./README/image-20260727101915454.png)
 
-![image-20260727102449525](/Users/Zhuanz/Desktop/webvpn/README/image-20260727102449525.png)
+![image-20260727102449525](./README/image-20260727102449525.png)
 
 ---
 
@@ -302,11 +302,11 @@ WebVPN 管理器是一款企业级 Web 运维堡垒机平台，通过浏览器�
 
 管理员可以新增自定义规则、修改现有规则、禁用不需要的规则，或一键恢复所有默认规则。
 
-![image-20260727101935660](/Users/Zhuanz/Desktop/webvpn/README/image-20260727101935660.png)
+![image-20260727101935660](./README/image-20260727101935660.png)
 
-![image-20260727102039226](/Users/Zhuanz/Desktop/webvpn/README/image-20260727102039226.png)
+![image-20260727102039226](./README/image-20260727102039226.png)
 
-![image-20260727102146238](/Users/Zhuanz/Desktop/webvpn/README/image-20260727102146238.png)
+![image-20260727102146238](./README/image-20260727102146238.png)
 
 ---
 
@@ -332,7 +332,7 @@ WebVPN 管理器是一款企业级 Web 运维堡垒机平台，通过浏览器�
 - 支持查看历史会话的详细信息
 - 记录每个会话的持续时长
 
-![image-20260727102352663](/Users/Zhuanz/Desktop/webvpn/README/image-20260727102352663.png)
+![image-20260727102352663](./README/image-20260727102352663.png)
 
 ---
 
@@ -359,9 +359,9 @@ WebVPN 管理器是一款企业级 Web 运维堡垒机平台，通过浏览器�
 **使用场景：**
 对于敏感应用开启录屏审计，可以在事后追溯操作行为，用于安全调查或合规审计。
 
-![image-20260727102237968](/Users/Zhuanz/Desktop/webvpn/README/image-20260727102237968.png)
+![image-20260727102237968](./README/image-20260727102237968.png)
 
-![image-20260727102546337](/Users/Zhuanz/Desktop/webvpn/README/image-20260727102546337.png)
+![image-20260727102546337](./README/image-20260727102546337.png)
 
 ---
 
@@ -377,7 +377,7 @@ WebVPN 管理器是一款企业级 Web 运维堡垒机平台，通过浏览器�
 - 查看会话持续时长
 - 限制同一账户同时只有一处登录（后续会话自动踢出前一个）
 
-![image-20260727102407253](/Users/Zhuanz/Desktop/webvpn/README/image-20260727102407253.png)
+![image-20260727102407253](./README/image-20260727102407253.png)
 
 ---
 
@@ -394,7 +394,7 @@ WebVPN 管理器是一款企业级 Web 运维堡垒机平台，通过浏览器�
 - 登录失败锁定策略
 - 会话超时时间
 
-![image-20260727102335764](/Users/Zhuanz/Desktop/webvpn/README/image-20260727102335764.png)
+![image-20260727102335764](./README/image-20260727102335764.png)
 
 ---
 
@@ -412,7 +412,7 @@ WebVPN 管理器是一款企业级 Web 运维堡垒机平台，通过浏览器�
 **使用场景：**
 确保用户退出时不会残留敏感数据在浏览器中，防止误操作。
 
-![image-20260727102649553](/Users/Zhuanz/Desktop/webvpn/README/image-20260727102649553.png)
+![image-20260727102649553](./README/image-20260727102649553.png)
 
 ---
 
@@ -434,7 +434,7 @@ WebVPN 管理器是一款企业级 Web 运维堡垒机平台，通过浏览器�
 2. 程序会自动检测到首次运行，启动安装向导
 3. 在浏览器中访问安装向导（程序启动时会显示地址，例如 `http://127.0.0.1:7010`）
 
-![image-20260727102753785](/Users/Zhuanz/Desktop/webvpn/README/image-20260727102753785.png)
+![image-20260727102753785](./README/image-20260727102753785.png)
 
 4. **按步骤完成配置：**
 
@@ -460,7 +460,7 @@ WebVPN 管理器是一款企业级 Web 运维堡垒机平台，通过浏览器�
 
 5. 配置完成后，程序自动转入后台运行
 
-![image-20260727102827990](/Users/Zhuanz/Desktop/webvpn/README/image-20260727102827990.png)
+![image-20260727102827990](./README/image-20260727102827990.png)
 
 ### 访问平台
 
